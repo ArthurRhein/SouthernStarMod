@@ -1,0 +1,6 @@
+sounds = {
+sound = {
+	name = "hino_rs"
+	file = "pmp_speeches/hino_rs.wav"
+}
+}

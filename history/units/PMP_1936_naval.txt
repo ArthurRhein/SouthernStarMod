@@ -1,0 +1,24 @@
+units = {
+
+	##### Naval OOB #####
+	fleet = {
+		name = "Marinha Farroupilha"			
+		naval_base = 10447 # Porto Alegre
+		task_force = {
+			name = "Frota Gaúcha"
+			location = 10447 # Porto Alegre
+			ship = { name = "HMAS Plata" definition = heavy_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = AST version_name = "Plata Class" } }	}
+			ship = { name = "HMAS Charrúa" pride_of_the_fleet = yes definition = heavy_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = AST version_name = "Charrúa Class" } } }
+			ship = { name = "HMAS Porto ALegre" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = AST version_name = "Porto ALegre Class" } } }
+			ship = { name = "HMAS Pelotas" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = AST version_name = "Pelotas Class" } } }
+			# Scrap Iron Flotilla
+			ship = { name = "HMAS Vampire" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AST version_name = "V/W Class" } } }
+			ship = { name = "HMAS Vendetta" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AST version_name = "V/W Class" } } }
+			ship = { name = "HMAS Voyager" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AST version_name = "V/W Class" } } }
+			ship = { name = "HMAS Waterhen" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AST version_name = "V/W Class" } } }
+			ship = { name = "HMAS Stuart" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AST version_name = "S Class" } } }
+		}				
+	}
+}
+
+

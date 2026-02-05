@@ -1,0 +1,27 @@
+characters = {
+	PMP_Flores_Cunha = {
+		name="Flores da Cunha"
+		portraits={
+			civilian={
+				large = "gfx/leaders/PMP/flores_cunha.dds"
+			}
+		}
+		country_leader={
+			ideology=despotism
+			expire="1960.2.10"
+		}
+	}
+
+	PMP_Wolfram_Metzler = {
+		name="Wolfram Metzler"
+		portraits={
+			civilian={
+				large = "gfx/leaders/PMP/wolfram_metzler.dds"
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1970.2.10"
+		}
+	}
+}

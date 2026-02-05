@@ -1,0 +1,6 @@
+PMP_first_decision_cat = {
+	icon = generic_political_actions
+	allowed = {
+		tag = PMP
+	}
+}

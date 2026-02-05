@@ -1,0 +1,8 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_portrait_PMP_Flores_Cunha"
+		textureFile = "gfx/leaders/PMP/flores_cunha.dds"
+	}
+	
+}
